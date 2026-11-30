@@ -4,7 +4,7 @@ Proyecto de las Unidades 3 y 4 (Back-End y publicación de app web) de **Desarro
 
 - **Alumno:** Jasmin Felipe Flores
 - **Grupo / Matrícula:** ITI-401_25311020002
-- **App publicada:** _https://TU-DOMINIO.com](https://edunexo-jas.infinityfreeapp.com/_
+- **App publicada:** _https://edunexo-jas.infinityfreeapp.com/_
 - **Código fuente:** https://github.com/jasminfefl/edunexo-jas
 
 ## ¿Qué es y para qué sirve?
