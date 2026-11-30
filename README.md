@@ -91,17 +91,21 @@ resources/             css/ · js/ · img/ · template/ (encabezado, pie y scrip
 | `.htaccess` bloquea `controllers/`, `models/`, `db/`, `utils/`, `views/`, `.md` y `.sql` | Que descarguen el código o la base de datos desde el navegador |
 | Redirección forzada a HTTPS (solo en producción) | Que los datos viajen sin cifrar |
 
-## Instalación local (XAMPP)
+## Instalación / Publicación (InfinityFree)
+1. Subir todos los archivos al hosting de InfinityFree, sin olvidar `.htaccess` y la carpeta `resources/` (ahí van los `js` del ojito).
+2. Crear la base de datos en el panel de InfinityFree e importar `db/jaspro.sql` (crea la base y los usuarios de prueba).
+3. Editar `db/config.php` con los datos de conexión que te da InfinityFree (host, usuario, contraseña y nombre de la base de datos).
+4. Editar `BASE_URL` con tu dominio real, por ejemplo: `https://tu-dominio.infinityfreeapp.com`.
+5. Activar el certificado SSL en el panel de InfinityFree y comprobar que funciona `mod_rewrite`.
+6. Abrir tu dominio y probar:
+   - Registrarte en `register.php` (tu usuario serán los últimos 4 dígitos de tu celular).
+   - La contraseña debe tener mínimo 8 caracteres, una mayúscula, un número y un carácter especial.
+   - Ya puedes ver / ocultar la contraseña con el ojito azul en login y registro.
+7. Después de subir cambios, abrir la página con `Ctrl + Shift + R` para borrar el caché y que se vean los cambios.
+
+## Instalación local (opcional, solo si lo quieres probar en tu compu con XAMPP)
 1. Copiar la carpeta del proyecto dentro de `htdocs/` y encender Apache y MySQL.
-2. En phpMyAdmin, importar `db/jaspro.sql` (crea la base y los usuarios de prueba).
+2. En phpMyAdmin, importar `db/jaspro.sql`.
 3. Revisar `db/config.php` (por defecto usuario `root` sin contraseña).
-4. Abrir `http://localhost/NOMBRE_DE_LA_CARPETA/`.
-
-## Publicación
-1. Subir los archivos al hosting, sin olvidar `.htaccess`.
-2. Crear la base de datos en el panel del hosting e importar `db/jaspro.sql`.
-3. Editar `db/config.php` con los datos de conexión del hosting.
-4. Activar el certificado SSL y comprobar que funciona `mod_rewrite`.
-5. Probar registro, login, cierre de sesión y el CRUD del administrador en la URL pública.
-
-**Hosting / dominio utilizado:** _ESCRIBE AQUÍ EL PROVEEDOR_
+4. Dejar `BASE_URL` en `http://localhost/NOMBRE_DE_LA_CARPETA`.
+5. Abrir `http://localhost/NOMBRE_DE_LA_CARPETA/`.
