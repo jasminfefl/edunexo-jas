@@ -1,6 +1,7 @@
 <?php
 class Auth
 {
+    // RBAC: admin = Admin, teacher = Editor, student = Cliente
     const ROLES = ['admin' => 1, 'teacher' => 2, 'student' => 3];
     const TODOS = ['admin', 'teacher', 'student'];
 
@@ -11,11 +12,12 @@ class Auth
     public static function login(array $u)
     {
         session_regenerate_id(true);               // evita Session Fixation
-        $_SESSION['id']      = (int)$u['id'];
-        $_SESSION['usuario'] = $u['usuario'];
-        $_SESSION['nombre']  = $u['nombre'];
-        $_SESSION['rol']     = $u['level'];
-        $_SESSION['rol_id']  = self::ROLES[$u['level']] ?? 3;
+        $_SESSION['id']         = (int)$u['id'];
+        $_SESSION['pk_usuario'] = (int)$u['id'];   // alias que pide la rúbrica
+        $_SESSION['usuario']    = $u['usuario'];
+        $_SESSION['nombre']     = $u['nombre'];
+        $_SESSION['rol']        = $u['level'];
+        $_SESSION['rol_id']     = self::ROLES[$u['level']] ?? 3;
     }
 
     public static function logout()
