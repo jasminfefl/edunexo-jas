@@ -1,0 +1,127 @@
+
+:root {
+  --jp-1: #0f766e;
+  --jp-2: #34d399;
+  --jp-dark: #042f2e;
+  --jp-bg: #f0fdfa;
+  --jp-accent: #f59e0b;
+}
+
+/* ---------- Página ---------- */
+.jp-body {
+  background: var(--jp-bg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.jp-main {
+  flex: 1;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* ---------- Barra de navegación ---------- */
+.jp-nav {
+  background: linear-gradient(90deg, var(--jp-dark), var(--jp-1));
+}
+
+.jp-nav .navbar-brand {
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: .5px;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.jp-nav .nav-link {
+  color: rgba(255, 255, 255, .85);
+}
+
+.jp-nav .nav-link:hover {
+  color: #fff;
+}
+
+.jp-nav .navbar-toggler {
+  background: rgba(255, 255, 255, .85);
+}
+
+/* ---------- Pie de página ---------- */
+.jp-footer {
+  background: var(--jp-dark);
+  color: rgba(255, 255, 255, .75);
+  padding: 1rem 0;
+}
+
+/* ---------- Tarjetas y botones ---------- */
+.jp-card {
+  background: #fff;
+  border: 0;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(15, 118, 110, .12);
+}
+
+.jp-btn {
+  background: linear-gradient(90deg, var(--jp-1), var(--jp-2));
+  border: 0;
+  color: #fff;
+  font-weight: 600;
+}
+
+.jp-btn:hover {
+  color: #fff;
+  filter: brightness(1.08);
+}
+
+/* ---------- Textos ---------- */
+.jp-title {
+  color: var(--jp-dark);
+  font-weight: 700;
+}
+
+.jp-hint {
+  color: #6b7280;
+  font-size: .85rem;
+}
+
+/* ---------- Insignias de nivel ---------- */
+.jp-badge {
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+.jp-admin {
+  background: #dc2626;
+}
+
+.jp-teacher {
+  background: #d97706;
+}
+
+.jp-student {
+  background: #0f766e;
+}
+
+/* ---------- Imagen del login ---------- */
+.jp-hero {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Formularios ---------- */
+.text-danger:empty {
+  display: none;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--jp-1);
+  box-shadow: 0 0 0 .2rem rgba(15, 118, 110, .2);
+}
+
+/* ---------- Tabla del directorio ---------- */
+table.dataTable thead th {
+  color: var(--jp-dark);
+}
