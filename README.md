@@ -103,9 +103,3 @@ resources/             css/ · js/ · img/ · template/ (encabezado, pie y scrip
    - Ya puedes ver / ocultar la contraseña con el ojito azul en login y registro.
 7. Después de subir cambios, abrir la página con `Ctrl + Shift + R` para borrar el caché y que se vean los cambios.
 
-## Instalación local (opcional, solo si lo quieres probar en tu compu con XAMPP)
-1. Copiar la carpeta del proyecto dentro de `htdocs/` y encender Apache y MySQL.
-2. En phpMyAdmin, importar `db/jaspro.sql`.
-3. Revisar `db/config.php` (por defecto usuario `root` sin contraseña).
-4. Dejar `BASE_URL` en `http://localhost/NOMBRE_DE_LA_CARPETA`.
-5. Abrir `http://localhost/NOMBRE_DE_LA_CARPETA/`.
