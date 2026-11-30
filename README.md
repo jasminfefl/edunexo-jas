@@ -1,10 +1,11 @@
-# JasPro · Sistema de usuarios
+# EduNexo · Directorio de estudiantes y docentes
 
 Proyecto de las Unidades 3 y 4 (Back-End y publicación de app web) de **Desarrollo de Software Multiplataforma**.
 
-- **Alumno:** JASMIN_FELIPE_FLORES
+- **Alumno:** Jasmin Felipe Flores
 - **Grupo / Matrícula:** ITI-401_25311020002
-- **URL pública:** _https://TU-DOMINIO.com_
+- **App publicada:** _https://TU-DOMINIO.com_
+- **Código fuente:** https://github.com/jasminfefl/edunexo-jas
 
 ## ¿Qué es y para qué sirve?
 
@@ -24,7 +25,7 @@ EduNexo es una aplicación web hecha en PHP con el patrón **MVC**. Sirve para q
 
 ## Usuarios de prueba que se ingresaron
 
-Se cargaron con `jaspro.sql` para poder probar cada nivel sin tener que registrar a nadie.
+Se cargaron con `db/jaspro.sql` para poder probar cada nivel sin tener que registrar a nadie.
 
 | Nivel | Usuario | Contraseña | Se ingresó para… |
 |---|---|---|---|
@@ -71,7 +72,7 @@ index.php              Punto de entrada
 controllers/           RouterController, UserController, UsuariosController
 models/                UsuarioModel (consultas a la base de datos)
 views/                 errors/ · users/ (login y registro) · usuarios/ (directorio)
-db/                    config.php y conexion.php
+db/                    config.php, conexion.php y jaspro.sql (base de datos)
 utils/                 Auth, Validator, View
 resources/             css/ · js/ · img/ · template/ (encabezado, pie y scripts)
 ```
@@ -92,6 +93,15 @@ resources/             css/ · js/ · img/ · template/ (encabezado, pie y scrip
 
 ## Instalación local (XAMPP)
 1. Copiar la carpeta del proyecto dentro de `htdocs/` y encender Apache y MySQL.
-2. En phpMyAdmin, importar `jaspro.sql` (crea la base y los usuarios de prueba).
+2. En phpMyAdmin, importar `db/jaspro.sql` (crea la base y los usuarios de prueba).
 3. Revisar `db/config.php` (por defecto usuario `root` sin contraseña).
-4. Abrir `http://localhost/jaspro/`.
+4. Abrir `http://localhost/NOMBRE_DE_LA_CARPETA/`.
+
+## Publicación
+1. Subir los archivos al hosting, sin olvidar `.htaccess`.
+2. Crear la base de datos en el panel del hosting e importar `db/jaspro.sql`.
+3. Editar `db/config.php` con los datos de conexión del hosting.
+4. Activar el certificado SSL y comprobar que funciona `mod_rewrite`.
+5. Probar registro, login, cierre de sesión y el CRUD del administrador en la URL pública.
+
+**Hosting / dominio utilizado:** _ESCRIBE AQUÍ EL PROVEEDOR_
