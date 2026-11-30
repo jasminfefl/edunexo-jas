@@ -5,7 +5,7 @@ $https = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
 
 // Errores: visibles solo en local (XAMPP); en el hosting se ocultan y se guardan en el log
 $local = in_array(explode(':', $_SERVER['HTTP_HOST'] ?? '')[0], ['localhost', '127.0.0.1'], true);
-ini_set('display_errors', $local ? '1' : '0');
+ini_set('display_errors', '1');
 ini_set('log_errors', '1');
 error_reporting(E_ALL);
 
