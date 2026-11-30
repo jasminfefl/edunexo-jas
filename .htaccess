@@ -1,0 +1,17 @@
+Options -Indexes
+RewriteEngine On
+
+RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:\d+)?$ [NC]
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Bloquear carpetas internas y archivos sensibles
+RewriteRule ^(controllers|models|db|utils|views)/ - [F,L]
+RewriteRule ^resources/template/ - [F,L]
+RewriteRule \.(md|sql)$ - [F,L]
+
+# Todo lo que no sea un archivo o carpeta real pasa por el router
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
